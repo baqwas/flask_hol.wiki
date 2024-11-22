@@ -3,7 +3,7 @@ The information at this site has been adapted from [tutorial](https://flask.pall
 
 * [Project Layout](https://github.com/baqwas/flask_hol/wiki/Project-Layout)
 * [Application Setup](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
-* [Define and Access the Database](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
+* [Define and Access the Database](https://github.com/baqwas/flask_hol/wiki/Define-and-Access-the-Database)
 * [Blueprints and Views](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
 * [Templates](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
 * [Static Files](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
