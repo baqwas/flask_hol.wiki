@@ -4,9 +4,9 @@ $ mkdir flask-tutorial
 $ cd flask-tutorial  
 ```
 
-It is strongly recommended using a **virtual environment** for this tutorial. The Python package [venv](https://docs.python.org/3/library/venv.html) will manage this mode of operation. Then follow the [installation instructions](https://flask.palletsprojects.com/en/stable/installation/) to set up a Python virtual environment and install Flask for your project.
+You should use a **virtual environment** for this tutorial. The Python package [venv](https://docs.python.org/3/library/venv.html) will manage this mode of operation. Then follow the [installation instructions](https://flask.palletsprojects.com/en/stable/installation/) to set up a Python virtual environment and install Flask for your project.
 
-The tutorial will assume you’re working from the flask-tutorial directory from now on. The file names at the top of each code block are relative to this directory.
+The tutorial will assume you’re working from the _flask-tutorial_ directory from now on. The file names at the top of each code block are relative to this directory.
 
 A Flask application can be as simple as a single file.
 hello.py  
@@ -28,15 +28,12 @@ The project directory will contain:
 * flaskr/, a Python package containing your application code and files  
 * tests/, a directory containing test modules  
 * .venv/, a Python virtual environment where Flask and other dependencies are installed 
-* instance/, where supporting files such sqlite are built
+* instance/, where supporting files such sqlite are built  
+* Installation files telling Python how to install your project
+* Version control config, such as [git](https://git-scm.com/). Version control, for all projects, is highly desirable and strongly recommended  
+* Other project files that ensure from continuous refinement and development  
 
-    Installation files telling Python how to install your project.
-
-    Version control config, such as [git](https://git-scm.com/). You should make a habit of using some type of version control for all your projects, no matter the size.
-
-    Any other project files you might add in the future.
-
-By the end, your project layout will look like this:
+Towards the end of the project, the layout will be similar to the following structure:  
 
 /home/user/Projects/flask-tutorial  
 ├── flaskr/  
