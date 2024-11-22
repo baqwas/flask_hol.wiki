@@ -8,8 +8,8 @@ You should use a **virtual environment** for this tutorial. The Python package [
 
 The tutorial will assume you’re working from the _flask-tutorial_ directory from now on. The file names at the top of each code block are relative to this directory.
 
-A Flask application can be as simple as a single file.
-hello.py  
+A Flask application can be as simple as a single file.  
+For example, hello.py  
 ```
 from flask import Flask
 
