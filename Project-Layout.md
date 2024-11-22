@@ -25,10 +25,10 @@ However, as a project gets bigger, it becomes overwhelming to keep all the code 
 
 The project directory will contain:
 
-* flaskr/, a Python package containing your application code and files  
-* tests/, a directory containing test modules  
-* .venv/, a Python virtual environment where Flask and other dependencies are installed 
-* instance/, where supporting files such sqlite are built  
+* _flaskr_/, a Python package containing your application code and files  
+* _tests_/, a directory containing test modules  
+* ._venv_/, a Python virtual environment where Flask and other dependencies are installed 
+* _instance_/, where supporting files such sqlite are built  
 * Installation files telling Python how to install your project
 * Version control config, such as [git](https://git-scm.com/). Version control, for all projects, is highly desirable and strongly recommended  
 * Other project files that ensure from continuous refinement and development  
