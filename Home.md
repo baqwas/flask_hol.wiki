@@ -1,5 +1,5 @@
-Welcome to the flask_hol wiki!
-Adapted from [tutorial](https://flask.palletsprojects.com/en/stable/tutorial/) as notes for self-paced learning. See also the [official tutorial](https://docs.python.org/3/tutorial/)
+# Welcome to the flask_hol wiki!
+The information at this site has been adapted from [tutorial](https://flask.palletsprojects.com/en/stable/tutorial/) as notes for self-paced learning. See also the [official tutorial](https://docs.python.org/3/tutorial/)
 
 * [Project Layout](https://github.com/baqwas/flask_hol/wiki/Project-Layout)
 * [Application Setup](https://flask.palletsprojects.com/en/stable/tutorial/factory/)
