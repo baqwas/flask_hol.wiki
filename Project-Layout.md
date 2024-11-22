@@ -64,8 +64,7 @@ Towards the end of the project, the layout will be similar to the following stru
 ├── pyproject.toml  
 └── MANIFEST.in  
 
-If you’re using version control, the following files that are generated while running your project should be ignored. There may be other files based on the editor you use. In general, ignore files that you didn’t write. For example, with git:
-.gitignore  
+If you are using version control, there are some files that are generated while running your project that should not be upgraded to the repository. There may be other files based on the editor you use. In general, ignore files that you didn’t write. For example, when using **git** you can record the filename or file type extension in the file _.gitignore_. This file can be pre-seeded by **git** if you specify your preferred build language, _e.g._, Python or C++.  
 ```
 .venv/
 
