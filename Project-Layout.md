@@ -25,7 +25,7 @@ However, as a project gets bigger, it becomes overwhelming to keep all the code 
 
 The project directory will contain:
 
-* _flaskr_/, a Python package containing your application code and files  
+* _flaskr_/, a Python package folder containing your application code and files, **note** the trailing '_/_' character for the folder examples  
 * _tests_/, a directory containing test modules  
 * ._venv_/, a Python virtual environment where Flask and other dependencies are installed 
 * _instance_/, where supporting files such sqlite are built  
