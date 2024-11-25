@@ -74,5 +74,5 @@ The output will be similar to the following:
 * Debugger PIN: nnn-nnn-nnn
 ```   
 
-Navigate to http://127.0.0.1:5000/hello with a browser. The resulting page will display the text “Hello, World!” on the top left corner.  
-If there is an error message regarding the port bein gin use already, you should choose a different port number and relaunch the application.  
+Navigate to http://127.0.0.1:5000/hello with a browser. The resulting page will display the text “Hello, World!” in the top left corner.  
+If there is an error message regarding the port being in use already, you should choose a different port number and relaunch the application.  
