@@ -10,7 +10,7 @@ The information at this site has been adapted from [tutorial](https://flask.pall
 * [Blog Blueprint](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
 * [Make the Project Installable](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
 * [Test Coverage](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
-* [Deploy to Production](hhttps://github.com/baqwas/flask_hol/wiki/Deploy-to-Production)
+* [Deploy to Production](https://github.com/baqwas/flask_hol/wiki/Deploy-to-Production)
 * [Keep Developing!](https://github.com/baqwas/flask_hol/wiki/Application-Setup)
 
 This tutorial illustrates the steps to create a basic blog application called **Flaskr**. Users will be able to:
