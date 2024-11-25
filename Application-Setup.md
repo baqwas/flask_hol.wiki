@@ -60,19 +60,19 @@ create_app is the application factory function.
 
 Now you can run your application using the flask command. From the terminal, tell Flask where to find your application, then run it in debug mode. Remember, you should still be in the top-level flask-tutorial directory, not the flaskr package.
 
-Debug mode shows an interactive debugger whenever a page raises an exception, and restarts the server whenever you make changes to the code. You can leave it running and just reload the browser page as you follow the tutorial.
-
+Debug mode shows an interactive debugger whenever a page raises an exception, and restarts the server whenever you make changes to the code. You can leave it running and just reload the browser page as you follow the tutorial.  
+```
 $ flask --app flaskr run --debug
-
-You’ll see output similar to this:
-
+```  
+The output will be similar to the following:  
+```
 * Serving Flask app "flaskr"
 * Debug mode: on
 * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 * Restarting with stat
 * Debugger is active!
 * Debugger PIN: nnn-nnn-nnn
+```   
 
-Visit http://127.0.0.1:5000/hello in a browser and you should see the “Hello, World!” message. Congratulations, you’re now running your Flask web application!
-
-If another program is already using port 5000, you’ll see OSError: [Errno 98] or OSError: [WinError 10013] when the server tries to start. See [Address already in use](https://flask.palletsprojects.com/en/stable/server/#address-already-in-use) for how to handle that.
+Navigate to http://127.0.0.1:5000/hello with a browser. The resulting page will display the text “Hello, World!” on the top left corner.  
+If there is an error message regarding the port bein gin use already, you should choose a different port number and relaunch the application.  
