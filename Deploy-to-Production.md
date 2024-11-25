@@ -43,9 +43,9 @@ It is advisable to refrain from using the deployment method for the app to run i
 ```
 (venv_flaskr) $ python -m pip install waitress
 ```  
-The name of the virtual environment is simply an illustration of the command line. The actual name may be different depending on deployment and operations standards for the production server.
+The name of the virtual environment, venv_flaskr, is simply an illustration of the command line. The actual name may be different depending on deployment and operations standards for the production server.
 ### Invoke flaskr app  
-The 
+The basic method to launch the app using Waitress is shown below:
 ```  
 (venv_flaskr) $ waitress-server --call 'flaskr:create_app'  
 ```  
