@@ -9,3 +9,7 @@ Some areas to refine or extend the app include but not limited to:
 * Permit the use of Markdown syntax for improved readability  
 * Syndicate the posts using Really Simply Syndicate (RSS) service  
 * And much, much more!  
+# References
+* [Pallets](https://flask.palletsprojects.com)
+* [Werkzeug](https://palletsprojects.com/p/werkzeug/)
+* [Extensions](https://flask.palletsprojects.com/en/stable/extensions/)
